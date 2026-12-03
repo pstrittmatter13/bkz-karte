@@ -2,7 +2,7 @@
 
 **Datensatz und Karte der Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung**
 
-Version 1.0.0 · Stichtag 24.11.2026 · [Karte öffnen](https://pstrittmatter13.github.io/bkz-karte/)
+Version 1.0.0 · Stichtag 24.11.2026 · [Karte öffnen](https://pstrittmatter13.github.io/bkz-karte/) · DOI [10.5281/zenodo.24787256](https://doi.org/10.5281/zenodo.24787256)
 
 ---
 
@@ -54,7 +54,7 @@ Pflege und Aktualisierung: [WARTUNG.md](WARTUNG.md).
 
 ## Zitierempfehlung
 
-> Schneider-Strittmatter, P. (2026): *Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026.* Datensatz und Karte, Version 1.0.0. https://github.com/pstrittmatter13/bkz-karte
+> Schneider-Strittmatter, P. (2026): *Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026.* Datensatz und Karte, Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24787256
 
 <details><summary>BibTeX</summary>
 
@@ -65,7 +65,9 @@ Pflege und Aktualisierung: [WARTUNG.md](WARTUNG.md).
   year         = {2026},
   version      = {1.0.0},
   howpublished = {Datensatz und Karte},
-  url          = {https://github.com/pstrittmatter13/bkz-karte}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24787256},
+  url          = {https://doi.org/10.5281/zenodo.24787256}
 }
 ```
 </details>
