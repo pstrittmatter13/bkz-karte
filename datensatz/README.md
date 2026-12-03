@@ -41,6 +41,7 @@ Der Datensatz sammelt die **veröffentlichten BKZ-Preisblätter**, die am Sticht
 | `auswertung.py` | erzeugt alle Zahlen dieses README aus den CSV-Dateien |
 | `pruefung.py` | prüft die Regeln (Abschnitt 3.4) und die Verweise auf Dateien und Prüfsummen |
 | `download_log.csv` | je Dokument: gesicherte Datei, Abrufweg, Größe, **SHA-256**, URL – Nachweis, welches Original gelesen wurde |
+| `archivkopien_wayback.csv` | je Dokument: Archivkopie in der Wayback Machine (Link, Zeitstempel) und Ergebnis – 123 Kopien mit gleicher SHA-256 wie die gelesene Datei, 13 archivierte Webseiten (Prüfsumme nicht vergleichbar), 17 nicht archivierbar (Archiv liefert kein PDF, Server nicht erreichbar oder Kopie abweichend); erstellt 03.12.2026 |
 | `download.sh` | lädt die Originale erneut (1 Abruf/s, eigener User-Agent), schreibt `download_log_neu.csv`; abweichende SHA-256 = Dokument seither geändert |
 | `groesse_eog_2026.csv` | VNB mit Erlösobergrenze (EOG) 2026, Anteil und kumuliertem Anteil (BNetzA-Veröffentlichung nach § 23b EnWG) |
 | `eog_zuordnung.csv` | Zuordnung der VNB der Auswertung zur EOG-Liste (Abschnitt 3.1) |
@@ -170,5 +171,5 @@ Je Dokument: `id`, `netzbetreiber`, `bezugsjahr`, `typ`, `region`, `bundesland`,
 ## 7 KI-Einsatz
 Suche, Erfassung, Methodenkodierung, Skripte und dieses README entstanden mit Claude (Anthropic) unter Anleitung des Autors. Claude ist kein Autor. Festlegungen (Geltungsbereich, Stichtagsregel, Umgang mit Abschlägen, Ausschlüsse) traf der Autor. Prüfung: 3.5.
 
-## 8 Veröffentlichung (geplant)
-Zenodo, Lizenz CC BY 4.0 (Daten) mit DOI und Concept-DOI für jährliche Fassungen. Vor dem Upload ergänzen: `CITATION.cff`, Lizenzhinweis in den Dateien, Metadaten (Autoren mit ORCID und Hochschule, Stichtag, Raum DE, Schlagwörter, Verweis auf Bachelorarbeit und Artikel), maschinenlesbares Schema (`datapackage.json`), Wayback-Snapshots aller URLs.
+## 8 Veröffentlichung
+Zenodo, Version 1.0.0 (Stichtag 24.11.2026), Lizenz CC BY 4.0 (Daten) und MIT (Code); DOI in `CITATION.cff` und im Haupt-README. Die BKZ-Werte sind in den Netzkosten-Atlas übernommen (Maier und Schneider-Strittmatter 2026, doi:10.5281/zenodo.24782402). Jährliche Fassungen erscheinen als neue Version derselben Concept-DOI.

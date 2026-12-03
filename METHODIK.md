@@ -52,7 +52,7 @@ Bei Gleichstand gewinnt die kleinere MaStR-Nummer, damit das Ergebnis reproduzie
 - *Suche nach Gemeinde* (Pilot, 129 Gemeinden): normale Suche „Ort/Gemeinde“ auf vnbdigital.de, Kreis im Suchtreffer geprüft; Link mit der Gemeindekennung von VNBdigital (`src/vnbdigital_csv.py`).
 - *Abfrage an einem Punkt* (übrige Gemeinden): ein Punkt sicher innerhalb der Gemeindefläche (shapely `point_on_surface`, UTM32 → WGS84), dieselbe Abfrage, die die Kartensuche der Seite nutzt, höchstens eine je Sekunde; Rohantworten werden gespeichert (`src/vnbdigital_abfrage.py`, Spalte `punkt`). Ein Punkt steht für die ganze Gemeinde – grenzen dort zwei HS-Netze aneinander, kann der Punkt im anderen liegen.
 
-Gespeichert werden je Gemeinde die angezeigten Netzbetreiber mit Hochspannung, das Abrufdatum und ein Link, der mit demselben Filter wieder zur Ergebnisseite führt (`zuordnung_vnbdigital.csv`); der Stand kann sich seit dem Abruf geändert haben.
+Gespeichert werden je Gemeinde die angezeigten Netzbetreiber mit Hochspannung, das Abrufdatum und ein Link, der mit demselben Filter wieder zur Ergebnisseite führt (`zuordnung_vnbdigital.csv`); der Stand kann sich seit dem Abruf geändert haben. Diese Rohliste liegt nur im GitHub-Repositorium, nicht im Zenodo-Archiv (VNBdigital erteilt keine Lizenz zur Weiterverwendung). In der Karte steht nur der übernommene Netzbetreiber je Gemeinde.
 
 **Regel:** Nennt VNBdigital genau einen Netzbetreiber mit Hochspannung, gilt er für die Gemeinde (Panel: „laut VNBdigital“, mit Link und Abrufdatum). Nennt es mehrere, bleibt die Gemeinde grau und das Panel nennt alle. Die MaStR-Nummer kommt über den Namen aus `data/mastr_netzbetreiber.csv`.
 

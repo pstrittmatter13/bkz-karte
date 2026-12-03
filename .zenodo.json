@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "title": "Baukostenzuschüsse der Stromverteilnetzbetreiber oberhalb der Niederspannung in Deutschland, Stichtag 24.11.2026",
+  "version": "1.0.0",
+  "language": "deu",
+  "creators": [
+    {
+      "name": "Schneider-Strittmatter, Paul",
+      "affiliation": "HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung",
+      "orcid": "0009-0009-0218-4134"
+    }
+  ],
+  "description": "<p>Datensatz und interaktive Karte der Baukostenzuschüsse (BKZ), die deutsche Stromverteilnetzbetreiber für Netzanschlüsse auf Hochspannung, Umspannung HS/MS, Mittelspannung und Umspannung MS/NS erheben. 332 Werte von 125 Netzbetreibern (77,3 % der Erlösobergrenzen 2026), jeder Wert aus dem veröffentlichten Preisblatt mit Fundstelle und SHA-256-Prüfsumme, mit Kodierung der Berechnungsmethode, Suchprotokoll und Prüfskripten. Der zuständige Netzbetreiber je Gemeinde und Spannungsebene ist aus dem Marktstammdatenregister der Bundesnetzagentur abgeleitet.</p><p>Erhoben für die Bachelorarbeit des Autors an der HTWG Konstanz. Die BKZ-Werte sind in den Netzkosten-Atlas übernommen (Maier und Schneider-Strittmatter 2026, doi:10.5281/zenodo.24782402).</p><p>Karte: https://pstrittmatter13.github.io/bkz-karte/ · Methode: METHODIK.md im Archiv.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Baukostenzuschuss",
+    "Netzanschluss",
+    "Verteilnetzbetreiber",
+    "Mittelspannung",
+    "Batteriespeicher",
+    "Marktstammdatenregister",
+    "construction cost contribution",
+    "distribution system operator",
+    "Germany"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24782402",
+      "relation": "isSourceOf",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://pstrittmatter13.github.io/bkz-karte/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Daten, Karte und Texte unter CC BY 4.0, Programmcode unter MIT (siehe LICENSE). Quellenvermerke für MaStR (Bundesnetzagentur) und VG250-EW (BKG) nach dl-de/by-2-0 in README.md."
+}
